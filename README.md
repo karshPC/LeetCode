@@ -146,6 +146,7 @@ A collection of LeetCode questions that I have worked on till date
 | [0047-permutations-ii](https://github.com/karshPC/LeetCode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/karshPC/LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/karshPC/LeetCode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/karshPC/LeetCode/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/karshPC/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/karshPC/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/karshPC/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -687,6 +688,7 @@ A collection of LeetCode questions that I have worked on till date
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/karshPC/LeetCode/tree/master/0054-spiral-matrix) |
 | [1260-shift-2d-grid](https://github.com/karshPC/LeetCode/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/karshPC/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/karshPC/LeetCode/tree/master/3360-stone-removal-game) |
@@ -721,6 +723,7 @@ A collection of LeetCode questions that I have worked on till date
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/karshPC/LeetCode/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/karshPC/LeetCode/tree/master/0064-minimum-path-sum) |
 | [1254-number-of-closed-islands](https://github.com/karshPC/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/karshPC/LeetCode/tree/master/1260-shift-2d-grid) |
