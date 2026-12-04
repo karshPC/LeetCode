@@ -574,6 +574,7 @@ A collection of LeetCode questions that I have worked on till date
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/karshPC/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2076-process-restricted-friend-requests](https://github.com/karshPC/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/karshPC/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/karshPC/LeetCode/tree/master/3310-remove-methods-from-project) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/karshPC/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -637,6 +638,7 @@ A collection of LeetCode questions that I have worked on till date
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/karshPC/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/karshPC/LeetCode/tree/master/1254-number-of-closed-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/karshPC/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [2685-count-the-number-of-complete-components](https://github.com/karshPC/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/karshPC/LeetCode/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/karshPC/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
