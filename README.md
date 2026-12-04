@@ -942,6 +942,7 @@ A collection of LeetCode questions that I have worked on till date
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/karshPC/LeetCode/tree/master/0175-combine-two-tables) |
 | [0197-rising-temperature](https://github.com/karshPC/LeetCode/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/karshPC/LeetCode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/karshPC/LeetCode/tree/master/0595-big-countries) |
