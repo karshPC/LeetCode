@@ -90,6 +90,7 @@ A collection of LeetCode questions that I have worked on till date
 | [1202-smallest-string-with-swaps](https://github.com/karshPC/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/karshPC/LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/karshPC/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/karshPC/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/karshPC/LeetCode/tree/master/1927-sum-game) |
 | [1987-number-of-unique-good-subsequences](https://github.com/karshPC/LeetCode/tree/master/1987-number-of-unique-good-subsequences) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/karshPC/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
