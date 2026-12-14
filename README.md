@@ -165,6 +165,7 @@ A collection of LeetCode questions that I have worked on till date
 | [0152-maximum-product-subarray](https://github.com/karshPC/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/karshPC/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karshPC/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/karshPC/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/karshPC/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/karshPC/LeetCode/tree/master/0217-contains-duplicate) |
@@ -512,6 +513,7 @@ A collection of LeetCode questions that I have worked on till date
 | [0069-sqrtx](https://github.com/karshPC/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/karshPC/LeetCode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/karshPC/LeetCode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/karshPC/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/karshPC/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/karshPC/LeetCode/tree/master/0507-perfect-number) |
@@ -670,6 +672,7 @@ A collection of LeetCode questions that I have worked on till date
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/karshPC/LeetCode/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/karshPC/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/karshPC/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -688,6 +691,7 @@ A collection of LeetCode questions that I have worked on till date
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/karshPC/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/karshPC/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/karshPC/LeetCode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -1029,4 +1033,16 @@ A collection of LeetCode questions that I have worked on till date
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karshPC/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
