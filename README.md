@@ -166,6 +166,7 @@ A collection of LeetCode questions that I have worked on till date
 | [0152-maximum-product-subarray](https://github.com/karshPC/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/karshPC/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karshPC/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/karshPC/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/karshPC/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/karshPC/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions that I have worked on till date
 | [0143-reorder-list](https://github.com/karshPC/LeetCode/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/karshPC/LeetCode/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karshPC/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/karshPC/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/karshPC/LeetCode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/karshPC/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/karshPC/LeetCode/tree/master/0283-move-zeroes) |
@@ -521,6 +523,7 @@ A collection of LeetCode questions that I have worked on till date
 | [0009-palindrome-number](https://github.com/karshPC/LeetCode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/karshPC/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/karshPC/LeetCode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/karshPC/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/karshPC/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/karshPC/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/karshPC/LeetCode/tree/master/0268-missing-number) |
