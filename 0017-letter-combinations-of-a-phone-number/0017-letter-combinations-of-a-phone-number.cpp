@@ -1,29 +1,25 @@
 class Solution {
 public:
 
-    vector<string> res;
-
-    void solve(string &digits, string &temp, int idx, unordered_map<char, string> &mpp){
-        
-        if(idx == digits.size()){
-            res.push_back(temp);
+    void generate(string &digits, int idx, int n, unordered_map<char, string> &mpp, string &temp, vector<string> &diary){
+        if(idx == n){
+            diary.push_back(temp);
             return;
         }
 
         string letters = mpp[digits[idx]];
 
-        for(char letter : letters){
-            temp.push_back(letter);
-            solve(digits, temp, idx+1, mpp);
+        for(int i = 0; i < letters.size(); i++){
+            temp.push_back(letters[i]);
+            generate(digits, idx+1, n, mpp, temp, diary);
             temp.pop_back();
-        }
-
-    return;
+        }       
     }
 
     vector<string> letterCombinations(string digits) {
-        int idx = 0;
-        unordered_map<char,string> mpp({
+        vector<string> diary;
+        string temp;
+        unordered_map<char, string> mpp{
             {'2',"abc"},
             {'3',"def"},
             {'4',"ghi"},
@@ -32,10 +28,9 @@ public:
             {'7',"pqrs"},
             {'8',"tuv"},
             {'9',"wxyz"}
-        });
-        string temp;
-    solve(digits, temp, idx, mpp);
-
-    return res;
+        };
+        int n = digits.size();
+        generate(digits, 0, n, mpp, temp, diary);
+        return diary;
     }
 };
