@@ -220,6 +220,7 @@ A collection of LeetCode questions that I have worked on till date
 | [2029-stone-game-ix](https://github.com/karshPC/LeetCode/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/karshPC/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/karshPC/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/karshPC/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/karshPC/LeetCode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/karshPC/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2295-replace-elements-in-an-array](https://github.com/karshPC/LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -449,6 +450,7 @@ A collection of LeetCode questions that I have worked on till date
 | [1096-brace-expansion-ii](https://github.com/karshPC/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/karshPC/LeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/karshPC/LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/karshPC/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/karshPC/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
@@ -714,6 +716,7 @@ A collection of LeetCode questions that I have worked on till date
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/karshPC/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/karshPC/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/karshPC/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 ## Number Theory
 |  |
 | ------- |
