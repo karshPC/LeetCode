@@ -96,6 +96,7 @@ A collection of LeetCode questions that I have worked on till date
 | [1927-sum-game](https://github.com/karshPC/LeetCode/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/karshPC/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1987-number-of-unique-good-subsequences](https://github.com/karshPC/LeetCode/tree/master/1987-number-of-unique-good-subsequences) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/karshPC/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/karshPC/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/karshPC/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2301-match-substring-after-replacement](https://github.com/karshPC/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -501,6 +502,7 @@ A collection of LeetCode questions that I have worked on till date
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/karshPC/LeetCode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/karshPC/LeetCode/tree/master/1872-stone-game-viii) |
 | [1987-number-of-unique-good-subsequences](https://github.com/karshPC/LeetCode/tree/master/1987-number-of-unique-good-subsequences) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/karshPC/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/karshPC/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/karshPC/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/karshPC/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
