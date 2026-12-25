@@ -1,1 +1,5 @@
-select *, if(x+y>z and y+z>x and x+z>y, "Yes","No") as triangle from triangle
+SELECT *,
+IF(
+    x + y > z AND y + z > x AND z + x > y, "Yes", "No"
+)
+AS triangle FROM triangle
