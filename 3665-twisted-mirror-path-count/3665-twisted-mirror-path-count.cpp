@@ -1,36 +1,24 @@
 class Solution {
+    static constexpr int mat[2][2][2] = {{{1, 1}, {1, 1}}, {{0, 1}, {1, 0}}};
+    static constexpr int MOD = 1000000007;
+
 public:
-    int uniquePaths(vector<vector<int>>& grid) {
-        constexpr int MOD = 1'000'000'007;
+    int uniquePaths(auto& A) {
+        int n = A[0].size(), left = 0;
+        vector<int> dp(n, 0);
 
-        int m = grid.size();
-        int n = grid[0].size();
+        dp[0] = 1;
 
-        vector<vector<array<long long, 2>>> f(
-            m, vector<array<long long, 2>>(n, {0, 0}));
+        for (int i = 0; i < A.size(); i++) {
+            left = 0;
+            for (int j = 0; j < n; j++) {
+                int c = A[i][j], top = dp[j];
 
-        f[0][0][0] = 1;
-
-        for (int i = 0; i < m; ++i) {
-            for (int j = 0; j < n; ++j) {
-                if (i > 0) {
-                    if (grid[i - 1][j] == 0) {
-                        f[i][j][0] = (f[i - 1][j][0] + f[i - 1][j][1]) % MOD;
-                    } else {
-                        f[i][j][0] = f[i - 1][j][1];
-                    }
-                }
-
-                if (j > 0) {
-                    if (grid[i][j - 1] == 0) {
-                        f[i][j][1] = (f[i][j - 1][0] + f[i][j - 1][1]) % MOD;
-                    } else {
-                        f[i][j][1] = f[i][j - 1][0];
-                    }
-                }
+                dp[j] = (left * mat[c][1][0] + top * mat[c][1][1]) % MOD;
+                left  = (left * mat[c][0][0] + top * mat[c][0][1]) % MOD;
             }
         }
 
-        return (f[m - 1][n - 1][0] + f[m - 1][n - 1][1]) % MOD;
+        return left;
     }
 };
